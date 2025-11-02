@@ -1,0 +1,15 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+env/
+
+# PyInstaller build folders
+build/
+dist/
+*.spec
+
+# Config file created by app
+takeabreak.json
